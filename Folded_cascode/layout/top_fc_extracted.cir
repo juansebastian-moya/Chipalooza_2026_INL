@@ -1,0 +1,150 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 18/12/2026 01:11
+
+* cell top_fc
+* pin Balance_Level
+* pin Iref
+* pin VDDA
+* pin VSSA
+* pin Vinn
+* pin Vinp
+* pin Voutn
+* pin Voutp
+.SUBCKT top_fc Balance_Level Iref VDDA VSSA Vinn Vinp Voutn Voutp
+* device instance $1 r0 *1 -27.69,90.3 pfet_05v0
+M$1 \$11 \$13 VDDA VDDA pfet_05v0 L=2U W=286U AS=103.532P AD=74.36P PS=350.44U
++ PD=291.2U
+* device instance $11 r0 *1 5.01,90.3 pfet_05v0
+M$11 \$12 \$13 VDDA VDDA pfet_05v0 L=2U W=286U AS=103.532P AD=74.36P PS=350.44U
++ PD=291.2U
+* device instance $21 r0 *1 -59.69,90.68 pfet_05v0
+M$21 Voutn \$10 \$11 VDDA pfet_05v0 L=2U W=286U AS=103.532P AD=74.36P
++ PS=350.44U PD=291.2U
+* device instance $31 r0 *1 37.01,90.68 pfet_05v0
+M$31 Voutp \$10 \$12 VDDA pfet_05v0 L=2U W=286U AS=103.532P AD=74.36P
++ PS=350.44U PD=291.2U
+* device instance $41 r0 *1 -40.1,193.58 pfet_05v0
+M$41 \$6 Balance_Level \$61 VDDA pfet_05v0 L=1U W=50U AS=22.875P AD=13P
++ PS=66.16U PD=52.08U
+* device instance $45 r0 *1 -33.46,193.58 pfet_05v0
+M$45 \$63 \$39 \$61 VDDA pfet_05v0 L=1U W=50U AS=22.875P AD=13P PS=66.16U
++ PD=52.08U
+* device instance $49 r0 *1 -36.61,125 pfet_05v0
+M$49 \$15 \$13 VDDA VDDA pfet_05v0 L=2U W=520U AS=188.24P AD=135.2P PS=638.48U
++ PD=530.4U
+* device instance $59 r0 *1 -3.85,122.875 pfet_05v0
+M$59 \$2 Vinp \$15 VDDA pfet_05v0 L=0.5U W=87U AS=39.8025P AD=22.62P PS=112.41U
++ PD=89.08U
+* device instance $63 r0 *1 0.79,122.875 pfet_05v0
+M$63 \$5 Vinn \$15 VDDA pfet_05v0 L=0.5U W=87U AS=39.8025P AD=22.62P PS=112.41U
++ PD=89.08U
+* device instance $67 r0 *1 5.65,175.22 pfet_05v0
+M$67 \$46 Iref \$35 VDDA pfet_05v0 L=2U W=5.72U AS=4.4044P AD=4.4044P PS=12.98U
++ PD=12.98U
+* device instance $68 r0 *1 12.25,188.145 pfet_05v0
+M$68 VDDA \$13 \$46 VDDA pfet_05v0 L=2U W=5.77U AS=4.4429P AD=4.4429P PS=13.08U
++ PD=13.08U
+* device instance $69 r0 *1 12.25,175.22 pfet_05v0
+M$69 \$10 \$36 \$36 VDDA pfet_05v0 L=2U W=5.72U AS=4.4044P AD=4.4044P PS=12.98U
++ PD=12.98U
+* device instance $80 r0 *1 18.85,175.22 pfet_05v0
+M$80 \$48 Iref \$37 VDDA pfet_05v0 L=2U W=5.72U AS=4.4044P AD=4.4044P PS=12.98U
++ PD=12.98U
+* device instance $81 r0 *1 18.85,188.145 pfet_05v0
+M$81 VDDA \$13 \$48 VDDA pfet_05v0 L=2U W=5.77U AS=4.4429P AD=4.4429P PS=13.08U
++ PD=13.08U
+* device instance $82 r0 *1 25.45,188.145 pfet_05v0
+M$82 VDDA \$13 \$13 VDDA pfet_05v0 L=2U W=5.77U AS=4.4429P AD=4.4429P PS=13.08U
++ PD=13.08U
+* device instance $83 r0 *1 25.45,175.22 pfet_05v0
+M$83 \$13 Iref Iref VDDA pfet_05v0 L=2U W=5.72U AS=4.4044P AD=4.4044P PS=12.98U
++ PD=12.98U
+* device instance $84 r0 *1 -58.44,215.15 pfet_05v0
+M$84 \$61 \$13 VDDA VDDA pfet_05v0 L=2U W=286U AS=88.946P AD=74.36P PS=327.04U
++ PD=296.4U
+* device instance $104 r0 *1 5.65,202.49 pfet_05v0
+M$104 \$72 \$71 \$32 VDDA pfet_05v0 L=2U W=4.36U AS=3.3572P AD=3.3572P
++ PS=10.26U PD=10.26U
+* device instance $105 r0 *1 5.65,190.68 pfet_05v0
+M$105 VDDA \$10 \$10 VDDA pfet_05v0 L=2U W=0.7U AS=0.539P AD=0.539P PS=2.94U
++ PD=2.94U
+* device instance $106 r0 *1 12.25,202.49 pfet_05v0
+M$106 \$69 \$71 \$71 VDDA pfet_05v0 L=2U W=4.36U AS=3.3572P AD=3.3572P
++ PS=10.26U PD=10.26U
+* device instance $107 r0 *1 18.85,202.22 pfet_05v0
+M$107 VDDA \$69 \$72 VDDA pfet_05v0 L=2U W=4.9U AS=3.773P AD=3.773P PS=11.34U
++ PD=11.34U
+* device instance $108 r0 *1 25.45,201.63 pfet_05v0
+M$108 VDDA \$69 \$69 VDDA pfet_05v0 L=2U W=6.08U AS=4.6816P AD=4.6816P PS=13.7U
++ PD=13.7U
+* device instance $109 r0 *1 -52.19,36.7 nfet_05v0
+M$109 \$2 \$8 VSSA VSSA nfet_05v0 L=2U W=1060U AS=337.875P AD=275.6P PS=1202.7U
++ PD=1068.32U
+* device instance $125 r0 *1 -6.69,32.775 nfet_05v0
+M$125 Voutn \$6 \$2 VSSA nfet_05v0 L=2U W=58.4U AS=42.632P AD=42.632P
++ PS=118.26U PD=118.26U
+* device instance $126 r0 *1 6.69,32.775 nfet_05v0
+M$126 \$5 \$6 Voutp VSSA nfet_05v0 L=2U W=58.4U AS=42.632P AD=42.632P
++ PS=118.26U PD=118.26U
+* device instance $127 r0 *1 14.39,36.7 nfet_05v0
+M$127 \$5 \$8 VSSA VSSA nfet_05v0 L=2U W=1060U AS=337.875P AD=275.6P PS=1202.7U
++ PD=1068.32U
+* device instance $143 r0 *1 -36.02,181.365 nfet_05v0
+M$143 VSSA \$6 \$6 VSSA nfet_05v0 L=2U W=1U AS=0.73P AD=0.52P PS=3.46U PD=2.04U
+* device instance $144 r0 *1 -32.98,181.365 nfet_05v0
+M$144 \$63 \$63 VSSA VSSA nfet_05v0 L=2U W=1U AS=0.52P AD=0.73P PS=2.04U
++ PD=3.46U
+* device instance $145 r0 *1 -36.02,169.605 nfet_05v0
+M$145 VSSA \$29 \$21 VSSA nfet_05v0 L=2U W=1.86U AS=1.3578P AD=0.9672P PS=5.18U
++ PD=2.9U
+* device instance $146 r0 *1 -32.98,169.605 nfet_05v0
+M$146 \$23 \$29 VSSA VSSA nfet_05v0 L=2U W=1.86U AS=0.9672P AD=1.3578P PS=2.9U
++ PD=5.18U
+* device instance $147 r0 *1 -35.52,175.715 nfet_05v0
+M$147 VDDA Voutn \$21 VSSA nfet_05v0 L=1U W=0.79U AS=0.5767P AD=0.4108P
++ PS=3.04U PD=1.83U
+* device instance $148 r0 *1 -33.48,175.715 nfet_05v0
+M$148 \$23 Voutp VDDA VSSA nfet_05v0 L=1U W=0.79U AS=0.4108P AD=0.5767P
++ PS=1.83U PD=3.04U
+* device instance $149 r0 *1 5.55,157.56 nfet_05v0
+M$149 VSSA \$29 \$29 VSSA nfet_05v0 L=2U W=1.9U AS=1.387P AD=1.387P PS=5.26U
++ PD=5.26U
+* device instance $150 r0 *1 5.95,164.825 nfet_05v0
+M$150 \$29 \$32 \$32 VSSA nfet_05v0 L=2U W=1.17U AS=0.8541P AD=0.8541P PS=3.8U
++ PD=3.8U
+* device instance $151 r0 *1 10.35,152.11 nfet_05v0
+M$151 VSSA \$8 \$25 VSSA nfet_05v0 L=2U W=12.8U AS=9.344P AD=9.344P PS=27.06U
++ PD=27.06U
+* device instance $152 r0 *1 10.75,164.825 nfet_05v0
+M$152 \$25 \$35 \$71 VSSA nfet_05v0 L=2U W=1.17U AS=0.8541P AD=0.8541P PS=3.8U
++ PD=3.8U
+* device instance $153 r0 *1 15.55,152.11 nfet_05v0
+M$153 VSSA \$8 \$8 VSSA nfet_05v0 L=2.8U W=12.8U AS=9.344P AD=9.344P PS=27.06U
++ PD=27.06U
+* device instance $154 r0 *1 15.55,164.825 nfet_05v0
+M$154 \$8 \$35 \$35 VSSA nfet_05v0 L=2U W=1.17U AS=0.8541P AD=0.8541P PS=3.8U
++ PD=3.8U
+* device instance $155 r0 *1 20.35,164.825 nfet_05v0
+M$155 \$27 \$37 \$36 VSSA nfet_05v0 L=2U W=1.17U AS=0.8541P AD=0.8541P PS=3.8U
++ PD=3.8U
+* device instance $156 r0 *1 20.75,151.31 nfet_05v0
+M$156 VSSA \$28 \$27 VSSA nfet_05v0 L=2U W=11.2U AS=8.176P AD=8.176P PS=23.86U
++ PD=23.86U
+* device instance $157 r0 *1 25.15,164.825 nfet_05v0
+M$157 \$28 \$37 \$37 VSSA nfet_05v0 L=2U W=1.17U AS=0.8541P AD=0.8541P PS=3.8U
++ PD=3.8U
+* device instance $158 r0 *1 25.55,151.31 nfet_05v0
+M$158 VSSA \$28 \$28 VSSA nfet_05v0 L=2U W=11.2U AS=8.176P AD=8.176P PS=23.86U
++ PD=23.86U
+* device instance $159 r0 *1 -58.995,182.75 ppolyf_u_1k_6p0
+R$159 \$22 Voutn VSSA 25000 ppolyf_u_1k_6p0 L=25U W=1U
+* device instance $163 r0 *1 -47.795,182.75 ppolyf_u_1k_6p0
+R$163 \$21 \$39 VSSA 100000 ppolyf_u_1k_6p0 L=100U W=1U
+* device instance $167 r0 *1 -12.805,182.75 ppolyf_u_1k_6p0
+R$167 \$39 \$23 VSSA 100000 ppolyf_u_1k_6p0 L=100U W=1U
+* device instance $168 r0 *1 -10.005,182.75 ppolyf_u_1k_6p0
+R$168 \$24 Voutp VSSA 25000 ppolyf_u_1k_6p0 L=25U W=1U
+* device instance $169 r0 *1 -48.45,155.3 cap_mim_2f0fF
+C$169 \$21 \$22 1e-12 cap_mim_2f0fF A=500P P=90U
+* device instance $170 r0 *1 -20.55,155.3 cap_mim_2f0fF
+C$170 \$23 \$24 1e-12 cap_mim_2f0fF A=500P P=90U
+.ENDS top_fc

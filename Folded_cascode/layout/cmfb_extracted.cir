@@ -1,0 +1,51 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 18/12/2026 01:06
+
+* cell cmfb
+* pin Balance_Level
+* pin VDDA
+* pin VSSA
+* pin Vb1
+* pin Vb4
+* pin Vb5
+* pin Vfbk
+* pin Voutn
+* pin Voutp
+.SUBCKT cmfb Balance_Level VDDA VSSA Vb1 Vb4 Vb5 Vfbk Voutn Voutp
+* device instance $1 r0 *1 -5.6,46.58 pfet_05v0
+M$1 Vb4 Balance_Level \$41 VDDA pfet_05v0 L=1U W=50U AS=22.875P AD=13P
++ PS=66.16U PD=52.08U
+* device instance $5 r0 *1 1.04,46.58 pfet_05v0
+M$5 \$27 Vfbk \$41 VDDA pfet_05v0 L=1U W=50U AS=22.875P AD=13P PS=66.16U
++ PD=52.08U
+* device instance $9 r0 *1 -1.52,34.365 nfet_05v0
+M$9 VSSA Vb4 Vb4 VSSA nfet_05v0 L=2U W=1U AS=0.73P AD=0.52P PS=3.46U PD=2.04U
+* device instance $10 r0 *1 1.52,34.365 nfet_05v0
+M$10 \$27 \$27 VSSA VSSA nfet_05v0 L=2U W=1U AS=0.52P AD=0.73P PS=2.04U PD=3.46U
+* device instance $11 r0 *1 -1.02,28.715 nfet_05v0
+M$11 VDDA Voutn \$11 VSSA nfet_05v0 L=1U W=0.79U AS=0.5767P AD=0.4108P PS=3.04U
++ PD=1.83U
+* device instance $12 r0 *1 1.02,28.715 nfet_05v0
+M$12 \$14 Voutp VDDA VSSA nfet_05v0 L=1U W=0.79U AS=0.4108P AD=0.5767P PS=1.83U
++ PD=3.04U
+* device instance $13 r0 *1 -1.52,22.605 nfet_05v0
+M$13 VSSA Vb5 \$11 VSSA nfet_05v0 L=2U W=1.86U AS=1.3578P AD=0.9672P PS=5.18U
++ PD=2.9U
+* device instance $14 r0 *1 1.52,22.605 nfet_05v0
+M$14 \$14 Vb5 VSSA VSSA nfet_05v0 L=2U W=1.86U AS=0.9672P AD=1.3578P PS=2.9U
++ PD=5.18U
+* device instance $15 r90 *1 -13.295,35.75 ppolyf_u_1k_6p0
+R$15 \$11 Vfbk VSSA 100000 ppolyf_u_1k_6p0 L=100U W=1U
+* device instance $18 m45 *1 24.495,35.75 ppolyf_u_1k_6p0
+R$18 \$5 Voutp VSSA 25000 ppolyf_u_1k_6p0 L=25U W=1U
+* device instance $19 r90 *1 -24.495,35.75 ppolyf_u_1k_6p0
+R$19 \$8 Voutn VSSA 25000 ppolyf_u_1k_6p0 L=25U W=1U
+* device instance $24 m45 *1 13.295,35.75 ppolyf_u_1k_6p0
+R$24 \$14 Vfbk VSSA 100000 ppolyf_u_1k_6p0 L=100U W=1U
+* device instance $25 m0 *1 13.95,8.3 cap_mim_2f0fF
+C$25 \$14 \$5 1e-12 cap_mim_2f0fF A=500P P=90U
+* device instance $26 r180 *1 -13.95,8.3 cap_mim_2f0fF
+C$26 \$11 \$8 1e-12 cap_mim_2f0fF A=500P P=90U
+* device instance $27 r0 *1 -23.94,68.15 pfet_05v0
+M$27 \$41 Vb1 VDDA VDDA pfet_05v0 L=2U W=286U AS=88.946P AD=74.36P PS=327.04U
++ PD=296.4U
+.ENDS cmfb

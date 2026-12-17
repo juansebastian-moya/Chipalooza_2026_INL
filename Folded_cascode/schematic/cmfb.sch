@@ -68,6 +68,10 @@ N 640 -260 660 -260 {lab=#net4}
 N 930 -280 930 -260 {lab=#net5}
 N 930 -260 940 -260 {lab=#net5}
 N 540 -230 810 -230 {lab=Vfbk}
+N 660 -310 700 -310 {lab=VSSA}
+N 950 -310 990 -310 {lab=VSSA}
+N 750 -170 790 -170 {lab=VSSA}
+N 870 -170 910 -170 {lab=VSSA}
 C {symbols/pfet_05v0.sym} 280 -370 0 0 {name=M1
 L=2u
 W=28.6u
@@ -166,16 +170,6 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {res.sym} 750 -190 3 0 {name=R3
-value=100k
-footprint=1206
-device=resistor
-m=1}
-C {res.sym} 870 -190 1 1 {name=R4
-value=100k
-footprint=1206
-device=resistor
-m=1}
 C {symbols/nfet_05v0.sym} 700 -110 0 0 {name=M8
 L=2u
 W=1.86u
@@ -393,23 +387,43 @@ node="[format %.4g [expr [ngspice::get_node \\\{v(@m.x1.x2.xm8.m0[vgs])\\\}] - [
 descr="Vov_M8="}
 C {lab_wire.sym} 540 -230 0 1 {name=p35 sig_type=std_logic lab=Vfbk}
 C {lab_wire.sym} 410 -180 0 0 {name=p21 sig_type=std_logic lab=Vdrain_M4}
-C {res.sym} 930 -310 0 1 {name=R75
-value=25k
-footprint=1206
-device=resistor
+C {symbols/ppolyf_u_1k_6p0.sym} 640 -310 0 1 {name=R75
+W=1e-6
+L=25e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
 m=1}
-C {res.sym} 640 -310 0 1 {name=R76
-value=25k
-footprint=1206
-device=resistor
+C {symbols/ppolyf_u_1k_6p0.sym} 930 -310 0 1 {name=R76
+W=1e-6
+L=25e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
 m=1}
-C {capa-2.sym} 690 -260 3 0 {name=C1
-m=1
-value=1p
-footprint=1206
-device=polarized_capacitor}
-C {capa-2.sym} 970 -260 3 0 {name=C2
-m=1
-value=1p
-footprint=1206
-device=polarized_capacitor}
+C {symbols/cap_mim_2f0fF.sym} 690 -260 1 0 {name=C1
+W=25e-6
+L=20e-6
+model=cap_mim_2f0fF
+spiceprefix=X
+m=1}
+C {symbols/cap_mim_2f0fF.sym} 970 -260 1 0 {name=C3
+W=25e-6
+L=20e-6
+model=cap_mim_2f0fF
+spiceprefix=X
+m=1}
+C {symbols/ppolyf_u_1k_6p0.sym} 750 -190 1 1 {name=R4
+W=1e-6
+L=100e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {symbols/ppolyf_u_1k_6p0.sym} 870 -190 1 1 {name=R3
+W=1e-6
+L=100e-6
+model=ppolyf_u_1k_6p0
+spiceprefix=X
+m=1}
+C {lab_wire.sym} 660 -310 0 1 {name=p27 sig_type=std_logic lab=VSSA}
+C {lab_wire.sym} 950 -310 0 1 {name=p28 sig_type=std_logic lab=VSSA}
+C {lab_wire.sym} 750 -170 0 1 {name=p29 sig_type=std_logic lab=VSSA}
+C {lab_wire.sym} 870 -170 0 1 {name=p30 sig_type=std_logic lab=VSSA}
